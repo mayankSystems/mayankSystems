@@ -1,14 +1,28 @@
-<p align="center">
-    <img src="github_cover.png" alt="mayankSystems Profile Banner" width="100%"/>
-    <h1 align="center">Hi, I'm Mayank Gupta 👋</h1>
-    <h3 align="center">Senior Backend Engineer from India 🇮🇳</h3>
-</p>
+<div align="center">
+  <img src="github_cover.png" alt="mayankSystems Profile Banner" width="100%" />
 
-**Distributed Systems · Java · Spring Boot · Kafka · Microservices · Payments**
+  <h1>Hi, I'm Mayank Gupta 👋</h1>
+  <h3>Backend Software Engineer &nbsp;·&nbsp; Payments, 3DS2 & Distributed Systems</h3>
 
-Backend engineer with 4+ years building high-availability, high-throughput systems in fintech and enterprise automation. I design for scale, own outcomes end-to-end, and ship with measurable impact.
+  <p>
+    <a href="https://linkedin.com/in/mayankSystems"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://mayankgupta-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="mailto:ce.mayank8@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://leetcode.com/u/mayankSystems"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+    <a href="https://www.hackerrank.com/profile/dev_mayank8"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
+    <a href="https://www.geeksforgeeks.org/profile/mayanksystems"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+  </p>
 
-📍 Bengaluru, India · [LinkedIn](https://linkedin.com/in/mayanksystems) · [Portfolio](https://mayankgupta-portfolio.vercel.app/) · [Email](mailto:ce.mayank8@gmail.com) · [LeetCode](https://leetcode.com/u/mayankSystems) · [HackerRank](https://www.hackerrank.com/profile/dev_mayank8) · [GfG](https://www.geeksforgeeks.org/profile/mayanksystems)
+  <p>
+    <code>Java</code> &nbsp;·&nbsp; <code>Spring Boot</code> &nbsp;·&nbsp; <code>EMV 3DS2</code> &nbsp;·&nbsp; <code>Apache Kafka</code> &nbsp;·&nbsp; <code>PCI-DSS</code> &nbsp;·&nbsp; <code>ClickHouse</code> &nbsp;·&nbsp; <code>AWS / K8s</code>
+  </p>
+</div>
+
+---
+
+> Backend Software Engineer with **4+ years** building high-availability, PCI-DSS-compliant distributed systems across fintech and enterprise automation. Currently at **PayU**, working on a multi-tenant **EMV 3-D Secure (3DS2)** platform processing **7–10M authentications/month** across **10 partner banks**.
+
+📍 Bengaluru, India &nbsp;·&nbsp; `System Design (HLD/LLD)` &nbsp;·&nbsp; `Payments & Card Authentication` &nbsp;·&nbsp; `High-Throughput APIs`
 
 ---
 
@@ -27,45 +41,13 @@ Systems that handle real load with real consequences:
 
 ## 💻 Tech Stack
 
-**Languages** · Java 17+ · Python · SQL · Bash
-
-**Backend** · Spring Boot · Spring Cloud · Spring Security · Spring Data JPA · Hibernate · OAuth2 / JWT · REST APIs · Resilience4j
-
-**Messaging** · Apache Kafka · Event-Driven Architecture · Dead Letter Topics · Kafka Streams
-
-**Databases** · PostgreSQL · MySQL · Oracle SQL · MongoDB · Redis · H2
-
-**Cloud & Infra** · AWS (EC2, RDS, S3, EKS) · Docker · Kubernetes · Jenkins · CI/CD · Prometheus · Grafana · Liquibase
-
-**Practices** · Microservices · Distributed Systems · TDD · SOLID · System Design (HLD/LLD) · Agile/Scrum
-
----
-
-## 🚀 Featured Projects
-
-### [Finvista Nexus](https://github.com/mayankSystems/finvista-nexus) — Cloud-Native Banking Platform
-🏷️ *Spring Boot · Spring Cloud · MySQL · Docker · OAuth2 · Spring Security · JUnit 5*
-
-Full microservices banking platform with three domain services (Accounts, Loans, Cards), API Gateway, and Config Server.
-
-- **OAuth2 Authorization Code** flow for user authentication; **Client Credentials** for service-to-service calls — no user credentials ever touch downstream services
-- JWT validation at the gateway layer; method-level `@PreAuthorize` per endpoint
-- Containerized via Docker Compose; images on Docker Hub; full Swagger/OpenAPI documentation
-- **95%+ test coverage** via JUnit 5 + Mockito + Testcontainers
-
-> Key engineering decision: used Spring Cloud Gateway as the single entry point — all inter-service OAuth2 token exchange is internal, keeping the surface area for auth vulnerabilities minimal.
-
----
-
-### [Project Chess](https://github.com/mayankSystems/projectchess) — Chess Engine in Java
-🏷️ *Java · Swing/AWT · OOP · Strategy / Factory / Observer Patterns · SOLID*
-
-Complete chess engine with GUI, full rule enforcement, and clean domain design.
-
-- **Strategy pattern** per piece type — each piece implements its own `canMoveTo()` rule; the board calls the piece's strategy, no switch/case in game logic
-- Check detection: tests all possible moves post-move to verify king safety
-- Full coverage: check, checkmate, stalemate, castling, en passant, pawn promotion
-- Clean separation between game domain logic and Swing presentation layer
+| Domain | Technologies |
+| :--- | :--- |
+| **Payments & Auth** | EMV 3-D Secure (3DS2), 3DS Server, ACS / Directory Server, Visa Payment Passkey (FIDO), Card-on-File & Network Tokenization (CoFT), Visa / Mastercard / RuPay, EMVCo |
+| **Security & Compliance** | PCI-DSS, OAuth2 / JWT, Spring Security, JWE / JOSE, Message-Level Encryption (MLE), SAST / DAST, SBOM, Rate Limiting, Key & Cert Management, SIEM |
+| **Languages & Data** | **Java** (Primary), C++, Python, SQL, Bash · MySQL, PostgreSQL, Oracle SQL, MongoDB, Redis, ClickHouse, Metabase |
+| **Frameworks & Arch** | Spring Boot, Spring Cloud, Spring Data JPA, Spring MVC, Hibernate, Vert.x, Resilience4j, Apache Kafka, Microservices, Event-Driven Architecture, REST APIs, HLD/LLD |
+| **Cloud & DevOps** | AWS (EC2, RDS, S3), Docker, Kubernetes (K8s), Nginx, Cloudflare, Jenkins, CI/CD, Linux, Prometheus, Grafana, Kibana / ELK, JUnit 5, Mockito |
 
 ---
 
@@ -86,21 +68,52 @@ Complete chess engine with GUI, full rule enforcement, and clean domain design.
 
 ---
 
-## 👨🏻‍💻 Engineering Focus
+## 🚀 Featured Projects
 
-Currently deepening expertise in:
-- **Card Authentication & Payment Security** — EMV 3DS2 (ACS / DS / 3DS Server), Visa Payment Passkey (FIDO), CoFT/network tokenization, PCI-DSS compliance, and JWE/MLE
-- **Payment Analytics at Scale** — ClickHouse & Metabase pipelines, real-time success-rate (SR) telemetry, and error-code attribution across multi-tenant bank estates
-- **High-Availability Distributed Systems** — Kafka idempotency and lag management, rate limiting (Nginx/Cloudflare), disaster recovery (DR), and resilient microservices architecture
+### [Finvista Nexus](https://github.com/mayankSystems/finvista-nexus) — Cloud-Native Banking Platform
+`Spring Boot` `Spring Cloud` `MySQL` `Docker` `OAuth2` `Spring Security` `JUnit 5`
+
+Full microservices banking platform with three domain services (Accounts, Loans, Cards), API Gateway, and Config Server.
+- **OAuth2 Authorization Code** flow for user authentication; **Client Credentials** for service-to-service calls — no user credentials ever touch downstream services
+- JWT validation at the gateway layer; method-level `@PreAuthorize` per endpoint
+- Containerized via Docker Compose; images on Docker Hub; full Swagger/OpenAPI documentation
+- **95%+ test coverage** via JUnit 5 + Mockito + Testcontainers
+
+> Key engineering decision: used Spring Cloud Gateway as the single entry point — all inter-service OAuth2 token exchange is internal, keeping the surface area for auth vulnerabilities minimal.
 
 ---
 
-## 🎓 Education & Credentials
+### [Project Chess](https://github.com/mayankSystems/projectchess) — Chess Engine in Java
+`Java` `Swing/AWT` `OOP` `Strategy / Factory / Observer` `SOLID`
 
-🎓 **M.Tech** — NIT Warangal (GPA: 8.07/10)
-🎓 **B.Tech** — NSUT West Campus, GGSIPU (GPA: 8.40/10)
-🏆 **GATE CE 2020** — AIR 3770 · 97th Percentile · Score 586
-🥇 **Gold Medal** — Geotechnical Engineering Lab, IIT Bombay 2018 (Top 5%)
+Complete chess engine with GUI, full rule enforcement, and clean domain design.
+- **Strategy pattern** per piece type — each piece implements its own `canMoveTo()` rule; the board calls the piece's strategy, no switch/case in game logic
+- Check detection: tests all possible moves post-move to verify king safety
+- Full coverage: check, checkmate, stalemate, castling, en passant, pawn promotion
+- Clean separation between game domain logic and Swing presentation layer
+
+---
+
+## 🎓 Education & Certifications
+
+| Degree / Credential | Institution / Issuer | Period | Score / Details |
+| :--- | :--- | :---: | :--- |
+| 🎓 **M.Tech**, Construction Tech & Management | National Institute of Technology, Warangal (NIT-W) | 2020 – 2022 | **8.07 / 10.0** |
+| 🎓 **B.Tech**, Civil Engineering | NSUT West Campus (formerly G.E.C. Delhi), GGSIPU | 2016 – 2020 | **8.40 / 10.0** |
+
+**Certifications & Achievements**
+- 📜 **Master Microservices with Spring Boot, Docker & Kubernetes** — Udemy *(Mar 2026)*
+- 📜 **Spring Boot 3, Spring 6 & Hibernate** — Udemy *(Jun 2024)*
+- 🏆 **GATE CE 2020** — All India Rank **3770** · **97th Percentile** · Score **586**
+- 🥇 **Gold Medal** — Geotechnical Engineering Lab, IIT Bombay 2018 *(Top 5%)*
+
+---
+
+## 👨🏻‍💻 Engineering Focus
+
+- **Card Authentication & Payment Security** — EMV 3DS2 (ACS / DS / 3DS Server), Visa Payment Passkey (FIDO), CoFT/network tokenization, PCI-DSS compliance, and JWE/MLE
+- **Payment Analytics at Scale** — ClickHouse & Metabase pipelines, real-time success-rate (SR) telemetry, and error-code attribution across multi-tenant bank estates
+- **High-Availability Distributed Systems** — Kafka idempotency and lag management, rate limiting (Nginx/Cloudflare), disaster recovery (DR), and resilient microservices architecture
 
 ---
 
